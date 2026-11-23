@@ -26,7 +26,6 @@
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>How it works</category>
     <category>How Bhavitta works</category>
-    <category>Most read</category>
     <description>A plain-language walk through the simulation engine: what goes in, what the recurrence does each year, how the two return models differ, and exactly how the score, the survival rate and the &quot;Ready at&quot; age are computed.</description>
     <media:content url="https://bhavitta.com/screenshots/web/example-chart.png" medium="image" />
   </item>
@@ -115,6 +114,7 @@
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>How much do I need?</category>
+    <category>Most read</category>
     <description>The chance ₹2–6 crore lasts to 90, by monthly spending and the age you stop working, and how much you need for ₹75,000 to ₹2 lakh a month. Every figure from the engine, in rupees.</description>
     <media:content url="https://bhavitta.com/screenshots/web/example-enough-compare.png" medium="image" />
   </item>
