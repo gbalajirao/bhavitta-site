@@ -6,13 +6,24 @@
   <atom:link href="https://bhavitta.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Retirement guides for India, NRIs and FIRE, with every figure from Bhavitta's own engine.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 17 Nov 2026 06:00:00 +0530</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 06:00:00 +0530</lastBuildDate>
   <image><url>https://bhavitta.com/icon-192.png</url><title>Bhavitta guides</title><link>https://bhavitta.com/guides.html</link></image>
+  <item>
+    <title>Laid off in India: how long can you last, and what happens to retirement?</title>
+    <link>https://bhavitta.com/laid-off-how-long-can-you-last-india.html</link>
+    <guid isPermaLink="true">https://bhavitta.com/laid-off-how-long-can-you-last-india.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0530</pubDate>
+    <dc:creator>Balaji Gururajan</dc:creator>
+    <category>India</category>
+    <category>When life changes</category>
+    <description>A single-earner family with a home loan, a 3-year-old and a plan to stop at 55. How many months the savings last, what the next job has to pay, and what the layoff does to the retirement age. Every figure from the engine, in rupees.</description>
+    <media:content url="https://bhavitta.com/screenshots/web/example-layoff-projections.png" medium="image" />
+  </item>
   <item>
     <title>Is ₹2 crore enough to retire in India?</title>
     <link>https://bhavitta.com/is-2-crore-enough-to-retire-india.html</link>
     <guid isPermaLink="true">https://bhavitta.com/is-2-crore-enough-to-retire-india.html</guid>
-    <pubDate>Tue, 17 Nov 2026 05:49:00 +0530</pubDate>
+    <pubDate>Tue, 17 Nov 2026 05:48:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>How much do I need?</category>
@@ -22,7 +33,7 @@
     <title>How the readiness score works</title>
     <link>https://bhavitta.com/how-it-works.html</link>
     <guid isPermaLink="true">https://bhavitta.com/how-it-works.html</guid>
-    <pubDate>Wed, 11 Nov 2026 05:48:00 +0530</pubDate>
+    <pubDate>Wed, 11 Nov 2026 05:47:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>How it works</category>
     <category>How Bhavitta works</category>
@@ -33,7 +44,7 @@
     <title>Bhavitta vs a retirement calculator</title>
     <link>https://bhavitta.com/bhavitta-vs-retirement-calculator.html</link>
     <guid isPermaLink="true">https://bhavitta.com/bhavitta-vs-retirement-calculator.html</guid>
-    <pubDate>Wed, 11 Nov 2026 05:47:00 +0530</pubDate>
+    <pubDate>Wed, 11 Nov 2026 05:46:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>Comparison</category>
     <category>How Bhavitta works</category>
@@ -43,7 +54,7 @@
     <title>Retirement planning in India, in rupees</title>
     <link>https://bhavitta.com/retirement-planning-india.html</link>
     <guid isPermaLink="true">https://bhavitta.com/retirement-planning-india.html</guid>
-    <pubDate>Wed, 11 Nov 2026 05:46:00 +0530</pubDate>
+    <pubDate>Wed, 11 Nov 2026 05:45:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>How Bhavitta works</category>
@@ -55,7 +66,7 @@
     <title>Is ₹1 crore enough to retire in India?</title>
     <link>https://bhavitta.com/is-1-crore-enough-to-retire-india.html</link>
     <guid isPermaLink="true">https://bhavitta.com/is-1-crore-enough-to-retire-india.html</guid>
-    <pubDate>Mon, 09 Nov 2026 05:51:00 +0530</pubDate>
+    <pubDate>Mon, 09 Nov 2026 05:50:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>How much do I need?</category>
@@ -66,7 +77,7 @@
     <title>Is ₹5 crore enough to retire in India?</title>
     <link>https://bhavitta.com/is-5-crore-enough-to-retire-india.html</link>
     <guid isPermaLink="true">https://bhavitta.com/is-5-crore-enough-to-retire-india.html</guid>
-    <pubDate>Mon, 09 Nov 2026 05:50:00 +0530</pubDate>
+    <pubDate>Mon, 09 Nov 2026 05:49:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>How much do I need?</category>
@@ -77,7 +88,7 @@
     <title>What if the market crashes the year you retire?</title>
     <link>https://bhavitta.com/market-crash-first-year-retirement-india.html</link>
     <guid isPermaLink="true">https://bhavitta.com/market-crash-first-year-retirement-india.html</guid>
-    <pubDate>Sat, 07 Nov 2026 05:54:00 +0530</pubDate>
+    <pubDate>Sat, 07 Nov 2026 05:53:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>Risks and costs</category>
@@ -88,7 +99,7 @@
     <title>Equity or debt after retirement: which makes the money last?</title>
     <link>https://bhavitta.com/equity-vs-debt-after-retirement-india.html</link>
     <guid isPermaLink="true">https://bhavitta.com/equity-vs-debt-after-retirement-india.html</guid>
-    <pubDate>Sat, 07 Nov 2026 05:53:00 +0530</pubDate>
+    <pubDate>Sat, 07 Nov 2026 05:52:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>Risks and costs</category>
@@ -99,7 +110,7 @@
     <title>College, weddings, cars: how one-time costs change your corpus</title>
     <link>https://bhavitta.com/one-time-costs-retirement-india.html</link>
     <guid isPermaLink="true">https://bhavitta.com/one-time-costs-retirement-india.html</guid>
-    <pubDate>Sat, 07 Nov 2026 05:52:00 +0530</pubDate>
+    <pubDate>Sat, 07 Nov 2026 05:51:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>Risks and costs</category>
@@ -110,7 +121,7 @@
     <title>Is ₹3 crore enough to retire in India?</title>
     <link>https://bhavitta.com/is-3-crore-enough-to-retire-india.html</link>
     <guid isPermaLink="true">https://bhavitta.com/is-3-crore-enough-to-retire-india.html</guid>
-    <pubDate>Thu, 05 Nov 2026 06:00:00 +0530</pubDate>
+    <pubDate>Thu, 05 Nov 2026 05:59:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>How much do I need?</category>
@@ -121,7 +132,7 @@
     <title>Moving back to India from the US: how much do you need?</title>
     <link>https://bhavitta.com/moving-back-to-india-from-us.html</link>
     <guid isPermaLink="true">https://bhavitta.com/moving-back-to-india-from-us.html</guid>
-    <pubDate>Thu, 05 Nov 2026 05:59:00 +0530</pubDate>
+    <pubDate>Thu, 05 Nov 2026 05:58:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>NRI</category>
     <category>Moving back from abroad</category>
@@ -133,7 +144,7 @@
     <title>Health insurance in retirement: how much does it add to your corpus?</title>
     <link>https://bhavitta.com/health-insurance-retirement-india.html</link>
     <guid isPermaLink="true">https://bhavitta.com/health-insurance-retirement-india.html</guid>
-    <pubDate>Thu, 05 Nov 2026 05:57:00 +0530</pubDate>
+    <pubDate>Thu, 05 Nov 2026 05:56:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>Risks and costs</category>
@@ -144,7 +155,7 @@
     <title>Which Indian city lets you retire earliest?</title>
     <link>https://bhavitta.com/earliest-retirement-city-india.html</link>
     <guid isPermaLink="true">https://bhavitta.com/earliest-retirement-city-india.html</guid>
-    <pubDate>Thu, 05 Nov 2026 05:56:00 +0530</pubDate>
+    <pubDate>Thu, 05 Nov 2026 05:55:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>Where to retire in India</category>
@@ -155,7 +166,7 @@
     <title>Retire in a metro, then move: how much does a later move save?</title>
     <link>https://bhavitta.com/retire-metro-then-move-india.html</link>
     <guid isPermaLink="true">https://bhavitta.com/retire-metro-then-move-india.html</guid>
-    <pubDate>Thu, 05 Nov 2026 05:55:00 +0530</pubDate>
+    <pubDate>Thu, 05 Nov 2026 05:54:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>Where to retire in India</category>
@@ -166,7 +177,7 @@
     <title>How much do you need to retire in India?</title>
     <link>https://bhavitta.com/retirement-corpus-india.html</link>
     <guid isPermaLink="true">https://bhavitta.com/retirement-corpus-india.html</guid>
-    <pubDate>Wed, 04 Nov 2026 05:58:00 +0530</pubDate>
+    <pubDate>Wed, 04 Nov 2026 05:57:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>How much do I need?</category>
@@ -177,7 +188,7 @@
     <title>Mumbai or Pune? Retiring in India at 55</title>
     <link>https://bhavitta.com/retire-in-india-mumbai-vs-pune.html</link>
     <guid isPermaLink="true">https://bhavitta.com/retire-in-india-mumbai-vs-pune.html</guid>
-    <pubDate>Wed, 04 Nov 2026 05:45:00 +0530</pubDate>
+    <pubDate>Wed, 04 Nov 2026 05:44:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>Where to retire in India</category>
@@ -188,7 +199,7 @@
     <title>Retire in Bangalore at 50, or stay in Seattle?</title>
     <link>https://bhavitta.com/retire-in-india-vs-us.html</link>
     <guid isPermaLink="true">https://bhavitta.com/retire-in-india-vs-us.html</guid>
-    <pubDate>Wed, 04 Nov 2026 05:44:00 +0530</pubDate>
+    <pubDate>Wed, 04 Nov 2026 05:43:00 +0530</pubDate>
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>Worked example</category>
     <category>Moving back from abroad</category>

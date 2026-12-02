@@ -9,6 +9,143 @@ This file is the full text of every guide on bhavitta.com, generated from the pa
 
 ---
 
+# Laid off in India: runway, next salary and retirement age
+
+URL: https://bhavitta.com/laid-off-how-long-can-you-last-india.html
+Last updated: 2026-12-02
+
+Short answer. A single-earner family in Bangalore with a ₹1.1 crore flat on an 80% loan, a 3-year-old and ₹27 lakh in liquid savings can last about 23 months without pay (25 if they cut living costs by a quarter), counting 3 months of severance, which is an assumption and not a norm: without it, about 18.5 months. In Pune or Noida it is about 27 months, in Mumbai about 17. How long the gap lasts matters much less for retirement than what the next job pays. Back at the old pay, a 12-month gap moves the earliest retirement age from 50 to 51; back at 80% of the old pay it moves it to 55; back at 60% it breaks the plan. To keep retiring at 55 the next job has to pay about 75% to 85% of the old salary, depending on the gap. To retire at 58 or 60 instead, about 65% to 75%. An 80% modelled chance of lasting to 90 is the bar throughout.
+
+Losing a job with a home loan, a child and one income is two questions at once: how long can we keep going, and what does it do to the plan we were building for retirement? The tables below come from Bhavitta's own engine, the same one the app runs, for one invented family. They are a stress test of a plan, not a forecast and not advice on your job search.
+
+### The family
+
+- Who: you (33), a spouse who is not earning, one child aged 3. Goal: stop working at 55.
+- Pay: ₹30 lakh gross taxable salary, about ₹2.1 lakh a month after income tax (new regime). That is before employee PF and professional tax, so real in-hand pay is likely lower by roughly ₹15,000 to ₹20,000 a month, which flatters the severance, the surplus and the minimum-pay table slightly.
+- Home: a ₹1.1 crore flat, 80% loan at 8.75% for 20 years, so an EMI of about ₹78,000 a month (the model stops it at 52).
+- Living costs: ₹55,000 a month for the three of them, excluding the EMI; ₹10,000 a month school fees rising 8% a year to age 47; college from 48 to 51; health insurance.
+- Savings: ₹27 lakh liquid (₹22 lakh in mutual funds and equity, ₹5 lakh cash). EPF ₹11 lakh and PPF ₹3 lakh are kept for retirement and not counted in the runway.
+
+Take-home of about ₹2.1 lakh against roughly ₹1.46 lakh of monthly outflow leaves about ₹64,000 a month to invest while employed.
+
+### How long can you last without pay?
+
+Liquid savings plus 3 months of severance (an assumption: statutory retrenchment pay mostly does not cover IT and finance professionals, and many people get 0 to 2 months; severance adds about 4 months here), divided by the monthly outflow: EMI plus living costs plus school fees plus health insurance. EPF and PPF are left out: they are retirement money, and PPF allows only partial withdrawal from the 7th year.
+
+*Months a laid-off family's liquid savings plus 3 months of severance last, divided by monthly outflow (EMI + living + school fees + health insurance). Salary is gross taxable salary, tax at new-regime rates. Single earner, spouse not earning, child aged 3, household of 3; home bought with an 80% loan at 8.75% over 20 years; living costs ₹55,000 a month excluding the EMI in Bangalore (scaled by city and salary band); ₹10,000 a month school fees rising 8% a year to 47; college at 48 to 51; health insurance; EPF and PPF kept for retirement, not counted in runway. Balanced India Monte Carlo (9.5% mean, 13% volatility), 10,000 trials, must last every year to 90. Bhavitta 2.11 engine.*
+
+| Salary band | Bangalore | Mumbai | Pune | Noida* |
+|---|---|---|---|---|
+| IT services, ₹18 lakh | 15.5 | 11.5 | 18.6 | 17.8 |
+| IT product or mid-level finance, ₹30 lakh | 22.8 | 16.7 | 27.5 | 26.7 |
+| Senior finance or tech, ₹45 lakh | 31.7 | 23.0 | 38.5 | 37.5 |
+
+Cutting living costs by 25% adds about 1.5 to 4 months depending on the cell (₹30 lakh Bangalore: 25.2). Home price, living cost and savings scale with the band (a flat of ₹66 lakh, ₹1.1 crore or ₹1.65 crore in Bangalore; Mumbai ₹1.6 crore, Pune ₹90 lakh and Noida ₹85 lakh at the middle band). *Noida is priced as Delhi NCR; it is not in Bhavitta's city list. Download this table (CSV).
+
+For what a retirement corpus has to cover once you do stop, see the corpus by city and the earliest retirement age by city; for the big costs in this plan, one-time costs and health insurance.
+
+The EMI is the line that does not bend: at ₹78,000 it is more than half of the ₹1.46 lakh monthly outflow in Bangalore. A renter in the same position would likely have a longer and more flexible runway (not modelled); this table is deliberately the harder case.
+
+Build your own version in Bhavitta. Set the currency to INR and build a plan for someone aged 33 in Bangalore earning ₹30 lakh a year, with ₹27 lakh saved. On My Plan, add the home loan (₹1.1 crore flat, 80% loan, 8.75%, 20 years), school fees (₹1.2 lakh a year, rising 8%), college from 48 to 51, health insurance, and your EPF and PPF balances. Set living costs to ₹55,000 a month, set the retirement age to 55, then add a one-off cost for the months without pay and a lower income from the year after. This gives you the same kind of picture for your own numbers; it will not reproduce the tables to the percentage point, because the tables use a few extra details (such as how EPF contributions continue). The CSV downloads below hold every figure quoted. Free on App Store · Google Play.
+
+### What the layoff does to retirement
+
+The gap itself is a one-off cash hit: the take-home lost beyond the 3 months severance covers. The new salary is a permanent change. Each cell below is the chance the money lasts to 90 if you stop at 55, then the earliest retirement age that clears the 80% bar. Baseline with no layoff: 97% at 55, earliest age 50.
+
+*Bangalore, ₹30 lakh band. Each cell: chance the money lasts to 90 if you stop at 55, then the earliest retirement age that clears 80%. Baseline with no layoff: 97% at 55, earliest age 50. Single earner, spouse not earning, child aged 3, household of 3; home bought with an 80% loan at 8.75% over 20 years; living costs ₹55,000 a month excluding the EMI in Bangalore (scaled by city and salary band); ₹10,000 a month school fees rising 8% a year to 47; college at 48 to 51; health insurance; EPF and PPF kept for retirement, not counted in runway. Balanced India Monte Carlo (9.5% mean, 13% volatility), 10,000 trials, must last every year to 90. Bhavitta 2.11 engine.*
+
+| Time out of work | Back at 100% pay | Back at 80% pay | Back at 60% pay |
+|---|---|---|---|
+| 3 months | 97% · age 50 | 88% · 54 | 33% · 61 |
+| 6 months | 97% · 51 | 86% · 54 | 20% · none |
+| 12 months | 96% · 51 | 82% · 55 | 0% · none |
+| 18 months | 94% · 52 | 75% · 56 | 0% · none |
+
+"None" means no retirement age up to 64 reaches 80%. Read down the 100% column: the gap alone moves the earliest age by at most two years. Read down the 80% column: 3 and 6 months make no difference, and beyond six months each extra six months costs about a year. Download this table (CSV).
+
+### What does the next job have to pay?
+
+The lowest re-employment pay, as a share of the old ₹30 lakh, at which the plan still holds an 80% chance:
+
+*Lowest re-employment pay, as a share of the old ₹30 lakh gross salary and in 5% steps, at which the plan still holds an 80% chance of lasting to 90, by gap and retirement age. Bangalore, ₹30 lakh band. Single earner, spouse not earning, child aged 3, household of 3; home bought with an 80% loan at 8.75% over 20 years; living costs ₹55,000 a month excluding the EMI in Bangalore (scaled by city and salary band); ₹10,000 a month school fees rising 8% a year to 47; college at 48 to 51; health insurance; EPF and PPF kept for retirement, not counted in runway. Balanced India Monte Carlo (9.5% mean, 13% volatility), 10,000 trials, must last every year to 90. Bhavitta 2.11 engine.*
+
+| Time out of work | To retire at 55 | To retire at 58 | To retire at 60 |
+|---|---|---|---|
+| 3 months | 75% (₹22.5 lakh) | 65% (₹19.5 lakh) | 65% |
+| 6 months | 75% | 70% (₹21 lakh) | 65% |
+| 12 months | 80% (₹24 lakh) | 70% | 70% |
+| 18 months | 85% (₹25.5 lakh) | 75% | 75% |
+
+Holding 55 needs roughly 80% to 85% of the old pay for gaps of a year or more, and about 75% for gaps of 6 months or less (an 80% modelled chance, searched in 5% steps). Below about 75%, the model points to 58 to 60 rather than 55. Download this table (CSV).
+
+### What if the assumptions are wrong?
+
+The base case assumes a 9.5% return and the costs above. Harsher versions:
+
+*Bangalore, ₹30 lakh band: chance of lasting to 90 if you stop at 55, then the earliest retirement age at 80%, with no layoff and after a 12-month gap back at 80% pay, under harsher assumptions. Single earner, spouse not earning, child aged 3, household of 3; home bought with an 80% loan at 8.75% over 20 years; living costs ₹55,000 a month excluding the EMI in Bangalore (scaled by city and salary band); ₹10,000 a month school fees rising 8% a year to 47; college at 48 to 51; health insurance; EPF and PPF kept for retirement, not counted in runway. Balanced India Monte Carlo (9.5% mean, 13% volatility), 10,000 trials, must last every year to 90. Bhavitta 2.11 engine.*
+
+| Assumption | No layoff | 12-month gap, back at 80% |
+|---|---|---|
+| As modelled (9.5% return) | 97% · 50 | 82% · 55 |
+| Return 8.5% | 92% · 52 | 67% · 57 |
+| Return 7.5% | 81% · 55 | 47% · 60 |
+| Living costs 20% higher | 92% · 53 | 54% · 59 |
+| College ₹16 lakh a year | 96% · 52 | 71% · 57 |
+| School fees rise 12% a year | 96% · 51 | 79% · 55 |
+| EPF and PPF balances halved | 96% · 51 | 79% · 56 |
+| Return 8.5% and living costs +20% | 82% · 55 | 36% · 61 |
+| Return 7.5%, living +20%, college ₹16 lakh | 57% · 59 | 7% · none |
+
+Under the harsher assumptions the earliest age after the layoff is 57 to 61, or none. School-fee growth at 12% moved the result by little; halving the EPF and PPF balances moved the earliest age from 55 to 56. Download this table (CSV).
+
+### What to do with this
+
+- Know your monthly outflow, and which part is fixed (the EMI), before a gap starts.
+- Work out the lowest offer you could accept, using the pay table, before you are in negotiations.
+- If an offer is below that line, the model's answer is a later retirement age, not a worse plan.
+- Run it on your own numbers in the app.
+
+### What the numbers assume, and what they leave out
+
+- The engine: 10,000 trials, Balanced India returns (9.5% mean, 13% volatility), rupee depreciation 0, to age 90, household of 3, default health-insurance premium rising 10% a year.
+- The home is shelter only: no sale proceeds are counted. Living costs stay at ₹55,000 a month in today's money after the child leaves, which is conservative.
+- The gap is modelled as lost take-home beyond 3 months of severance, spent at once. The engine works in whole years, so runway months are simple arithmetic (liquid savings and severance divided by outflow), not a simulation. Re-employment starts the year after the layoff.
+- Not included: unemployment benefit, spouse income, bonus, ESOPs, and the tax effect of the home loan interest deduction.
+- Things that flatter the numbers: take-home ignores employee PF and professional tax; EPF contributions keep going at the old pay through the gap and after re-employment at a lower pay; re-employment pay stays flat to 64; age 33 is modelled at full pay, so the gap is only a one-off cash hit; property tax (0.2%) is in the plan but not in the runway; the base college cost is the app's default (₹8 lakh, against the ₹16 lakh stress case); losing employer group health cover is not modelled.
+
+### Common questions
+
+#### How long can I survive without a job in India?
+
+For a single-earner family with a ₹1.1 crore Bangalore flat on an 80% loan, a 3-year-old and ₹27 lakh in liquid savings, about 23 months, counting 3 months of severance as an assumption (about 18.5 months without it). In Pune or Noida about 27 months, in Mumbai about 17. Cutting living costs by a quarter adds about 1.5 to 4 months.
+
+#### How much should my next salary be after a layoff?
+
+To keep retiring at 55 with an 80% chance of the money lasting to 90, about 75% of the old pay for a gap of up to 6 months, 80% for 12 months and 85% for 18 months. To retire at 58 or 60 instead, about 65% to 75%. Below those lines the model points to a later retirement age, not a worse plan.
+
+#### Does a layoff delay my retirement?
+
+The pay of the next job matters much more than the gap. Back at the old pay, a 12-month gap moves the earliest retirement age from 50 to 51. Back at 80% of the old pay it moves it to 55, and back at 60% no retirement age up to 64 reaches an 80% chance.
+
+#### Does this apply if my plan was already weak before the layoff?
+
+Not as written. These tables assume a family that starts healthy. With no layoff at all, the ₹18 lakh Bangalore case is already at 78% at 55 with an earliest age of 56, and Mumbai at ₹30 lakh is at 65% with an earliest age of 57. Run your own numbers in the app instead.
+
+#### Should I withdraw my EPF after losing my job?
+
+The model treats EPF and PPF as retirement money, not runway, because withdrawing them eases the runway but costs future retirement income. The EPFO rules to check first: up to 75% can be withdrawn after one month without a job and the rest after two months, a withdrawal with under 5 years of service is taxable with TDS, and PPF allows partial withdrawal only from the 7th year. Check the current rules with EPFO; this is not advice.
+
+### Run your own number
+
+- Set the currency to INR at the top of the app. New plans start with Indian defaults.
+- On the Start tab, enter your age, savings, income and city.
+- On My Plan, add your home loan, school fees, health insurance, EPF and PPF from "Add a life event", and a one-off cost for the months you expect without pay.
+- The Projections tab shows your chance of lasting to 90 and the earliest age you could stop at 80%; the retirement-age slider shows what a later or earlier age does.
+
+Educational, not advice. These figures are the engine's output for an invented household using Bhavitta's defaults. They are a stress test, not a forecast, and not a recommendation about a job offer, a withdrawal from EPF or PPF, or a retirement age. Returns, inflation, scheme rules and tax change; talk to a SEBI-registered adviser about your own situation.
+
+---
+
 # Is ₹3 crore enough to retire in India? Chance by spending and age
 
 URL: https://bhavitta.com/is-3-crore-enough-to-retire-india.html
@@ -295,6 +432,7 @@ Three things push the Indian figure below 4%. The gap between returns and inflat
 - Owning your home. The resident estimates include rent. A paid-off home takes a large share out of yearly spending, and the corpus falls roughly in proportion.
 - A pension. Even a fixed EPS pension of about ₹1 lakh a year from 58 reduces what the corpus has to cover, though it buys less every year.
 - Money you cannot touch yet. EPF pays out at 58, PPF matures after 15 years and NPS mostly at 60. Retire at 50 and the years until then come from the liquid part of your savings alone.
+- A layoff on the way. A gap of a year at the same pay moves the earliest age by about a year; a lower next salary moves it much more. Laid off in India works through a family with a home loan.
 - Dollar savings. An NRI retiring to India with a US portfolio faces rupee depreciation as well as returns; see how much you need to move back from the US and Bangalore at 50 vs Seattle.
 
 If you know your monthly spending rather than your city, Is ₹3 crore enough? gives the chance for ₹75,000 to ₹2 lakh a month at each retirement age.
@@ -440,6 +578,8 @@ Salaries are gross, taxed under the new regime (9.6%, 15.9% and 22.0% effective)
 ### Why does Mumbai cost so many years?
 
 Mumbai's resident cost estimate is about ₹5 lakh a year above Pune's, mostly rent. On a ₹30 lakh salary that is nearly a third less saved every year, and a larger pot needed at the end: about ₹3.95 crore at 55 in Mumbai against ₹2.5 crore in Pune (see the corpus-by-city guide). The two effects together turn 47 into 57. Higher incomes narrow the gap, because rent becomes a smaller share of what you earn: on ₹50 lakh a year the difference is five years.
+
+These ages assume the job continues. If a layoff comes first, the pay of the next job moves the earliest age far more than the length of the gap: see laid off in India: how long you can last and what it does to retirement.
 
 ### What the numbers assume
 
