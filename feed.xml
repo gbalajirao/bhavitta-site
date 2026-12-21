@@ -37,7 +37,6 @@
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>How it works</category>
     <category>How Bhavitta works</category>
-    <category>Most read</category>
     <description>A plain-language walk through the simulation engine: what goes in, what the recurrence does each year, how the two return models differ, and exactly how the score, the survival rate and the &quot;Ready at&quot; age are computed.</description>
     <media:content url="https://bhavitta.com/screenshots/web/example-chart.png" medium="image" />
   </item>
@@ -181,6 +180,7 @@
     <dc:creator>Balaji Gururajan</dc:creator>
     <category>India</category>
     <category>How much do I need?</category>
+    <category>Most read</category>
     <description>The corpus a couple needs to retire at 45, 50 or 55 in seven Indian cities, with the chance it lasts to 90. Every figure from the engine, in rupees.</description>
     <media:content url="https://bhavitta.com/screenshots/web/example-corpus-projections.png" medium="image" />
   </item>
